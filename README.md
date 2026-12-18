@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/asitos"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:4shut0shparashar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://leetcode.com/u/asitos/"><img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black" alt="LeetCode"></a>
-  
+
   [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/asitos)
 
 </div>
@@ -47,7 +47,7 @@ the central index for lightweight, zero-dependency c++ tools and embedded system
 my earlier web, python, and ongoing dsa and pentensting:
 
 - **personal arch dotfiles:** [dotfiles](https://github.com/asitos/dotfiles) (hyprland), [neovim-dotfiles](https://github.com/asitos/neovim-dotfiles), [hyprlock-dotfiles](https://github.com/asitos/hyprlock-dotfiles)
-- **electronics/robotics:** [wifebox](https://github.com/asitos/wifebox), [pathfinder](https://github.com/asitos/pathfinder)
+- **electronics/robotics:** [wifebox](https://github.com/asitos/wifebox), [pathfinder](https://github.com/asitos/pathfinder), [bunty](https://github.com/asitos/bunty)
 - **over the wire wargames:** [overTheWire](https://github.com/asitos/overTheWire) (regularly solving wargames)
 - **dsa & problem solving:** [corporateMajdoori](https://github.com/asitos/corporateMajdoori) (daily algorithms and data structures progress)
 - **python experiments:** [handSkeleton](https://github.com/asitos/handSkeleton) (mediapipe/opencv), [fitness-centre-dbms](https://github.com/asitos/fitness-centre-dbms), [covid-data-analysis](https://github.com/asitos/covid-data-analysis)
